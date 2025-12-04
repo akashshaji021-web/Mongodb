@@ -1,0 +1,18 @@
+// 1. Create / switch to the database
+use SchoolLibrary
+
+// 2. Create the collection by inserting a sample book
+db.Books.insertOne({
+    title: "Introduction to Science",
+    author: "Dr. Smith",
+    available: true
+})
+
+// 3. View collections to confirm Books exists
+show collections
+
+// 4. Drop the Books collection
+db.Books.drop()
+
+// 5. Drop the SchoolLibrary database
+db.dropDatabase()
