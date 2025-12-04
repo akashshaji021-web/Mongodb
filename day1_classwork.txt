@@ -1,0 +1,19 @@
+//  Create (or switch to) the BakeryShop database
+use BakeryShop
+
+//  Create the Orders collection (this happens automatically when inserting)
+db.createCollection("Orders")
+
+// Insert a sample order document
+db.Orders.insertOne({
+    customerName: "Alice Johnson",
+    item: "Chocolate Cake",
+    quantity: 2,
+    totalPrice: 500
+})
+
+// Drop the Orders collection
+db.Orders.drop()
+
+// Drop the BakeryShop database
+db.dropDatabase()
